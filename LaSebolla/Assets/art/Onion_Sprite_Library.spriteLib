@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Mouth
+    m_Hash: 520385427
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Mouth_Angry
+      m_Hash: 104523049
+      m_Sprite: {fileID: -7558506421047049837, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7558506421047049837, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+    - m_Name: Mouth_Happy
+      m_Hash: 940982393
+      m_Sprite: {fileID: 2333272165472408385, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2333272165472408385, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+    - m_Name: Mouth_Tight
+      m_Hash: 1030832900
+      m_Sprite: {fileID: -2275590972106688927, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2275590972106688927, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 3
+  - m_Name: Eyes
+    m_Hash: 120101800
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Eyes_Angry
+      m_Hash: 946401751
+      m_Sprite: {fileID: -5329011799529575081, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -5329011799529575081, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+    - m_Name: Eyes_Happy
+      m_Hash: 105141383
+      m_Sprite: {fileID: -1117455890932976248, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1117455890932976248, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+    - m_Name: Eyes_Closed
+      m_Hash: 366708900
+      m_Sprite: {fileID: -2514630504922320673, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2514630504922320673, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 3
+  - m_Name: Hand_L
+    m_Hash: 552982707
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Fist_l
+      m_Hash: 800390904
+      m_Sprite: {fileID: 673188801240395097, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 673188801240395097, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+    - m_Name: Hand_l
+      m_Hash: 463206523
+      m_Sprite: {fileID: 2368247295246079217, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2368247295246079217, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 2
+  - m_Name: Hand_R
+    m_Hash: 452650448
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Fist_r
+      m_Hash: 364626843
+      m_Sprite: {fileID: 6594146661431373832, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6594146661431373832, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+    - m_Name: Hand_r
+      m_Hash: 563397912
+      m_Sprite: {fileID: 1341325068905574287, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1341325068905574287, guid: 437b9adaaa9641e488591791df2006f7, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 2
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639326026209794523
+  m_Version: 1
